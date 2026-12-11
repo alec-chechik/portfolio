@@ -111,6 +111,7 @@
                 <p>
                         <!-- Gameplay happens within the panels of a triptych, which also serves as the main UI. Since it will be running while players have other apps open, optimization is one of our top priorities!
                         The style is inspired by early PSX graphics for both its nostalgic style and optimization, keeping our character poly counts low and texture sets small. -->
+                        TOTENTANZ
                         To achieve the dithered PSX look, a post-processing shader is applied on top of the camera render. It increases the size of each pixel shown on screen, reduces color depth, and applies a dithering matrix to blend between colors.
                     </p>
                 </div>
@@ -203,65 +204,79 @@
                         <button class="read-more-btn">See Process</button>
                         </div>
                     <!-- end TOD transitions -->
-                     
-                     <figure>
-                                    <a href="images/totentanz/TTZ_Fog.png"> 
-                                        <img src="images/totentanz/TTZ_Fog.png" 
-                                        srcset="images/totentanz/TTZ_Fog.png 1000w, 
-                                        images/totentanz/TTZ_Fog.png 500w" 
-                                        sizes="(max-width: 1000px) 100vw, 1000px" alt="">
-                                    </a>
-                                    <figcaption>
-                                    </figcaption>
-                                </figure>
-                            
-                            <figure>
-                                    <a href="images/totentanz/lighthouse_crashingWaves.gif"> 
-                                        <img src="images/totentanz/lighthouse_crashingWaves.gif" 
-                                        srcset="images/totentanz/lighthouse_crashingWaves.gif 1000w, 
-                                        images/totentanz/lighthouse_crashingWaves.gif 500w" 
-                                        sizes="(max-width: 1000px) 100vw, 1000px" alt="">
-                                    </a>
-                                </figure>
-                            <span class="dots"></span>
-                            <span class="more-text" style="display: none;">
-                                <figure>
-                                        <a href="images/totentanz/crashingWaves_nodeGraph.png"> 
-                                            <img src="images/totentanz/crashingWaves_nodeGraph.png" 
-                                            srcset="images/totentanz/crashingWaves_nodeGraph.png 1000w, 
-                                            images/totentanz/crashingWaves_nodeGraph.png 500w" 
-                                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
-                                        </a>
-                                        <figcaption>
-                                            Crashing waves shader and geometry node graphs.
-                                        </figcaption>
-                                    </figure>
+                    <h2><b>Environment VFX</b></h2>
+                    <figure>
+                        <a href="images/shaders/ttz_ABGFoliageB_01.png"> 
+                            <img src="images/shaders/ttz_ABGFoliageB_01.png" 
+                            srcset="images/shaders/ttz_ABGFoliageB_01.png 1000w, 
+                            images/shaders/ttz_ABGFoliageB_01.png 500w" 
+                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
+                        </a>
+                        <figcaption>
+                            Foliage block-in done in Blender.
+                            Environment model by Kamilla Bylina.
+                        </figcaption>
+                    </figure>
+        
+                    <figure>
+                        <a href="images/totentanz/TTZ_Fog.png"> 
+                            <img src="images/totentanz/TTZ_Fog.png" 
+                            srcset="images/totentanz/TTZ_Fog.png 1000w, 
+                            images/totentanz/TTZ_Fog.png 500w" 
+                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
+                        </a>
+                        <figcaption>
+                            I was responsible for the ocean, fog, lightbeam and assembly. Lighthouse model by Maggie Rose, textures by Diem Nguyen.
+                        </figcaption>
+                    </figure>
+                    
+                    <figure>
+                        <a href="images/totentanz/lighthouse_crashingWaves.gif"> 
+                            <img src="images/totentanz/lighthouse_crashingWaves.gif" 
+                            srcset="images/totentanz/lighthouse_crashingWaves.gif 1000w, 
+                            images/totentanz/lighthouse_crashingWaves.gif 500w" 
+                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
+                        </a>
+                    </figure>
+                    <span class="dots"></span>
+                    <span class="more-text" style="display: none;">
+                    <figure>
+                        <a href="images/totentanz/crashingWaves_nodeGraph.png"> 
+                            <img src="images/totentanz/crashingWaves_nodeGraph.png" 
+                            srcset="images/totentanz/crashingWaves_nodeGraph.png 1000w, 
+                            images/totentanz/crashingWaves_nodeGraph.png 500w" 
+                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
+                        </a>
+                        <figcaption>
+                            Crashing waves shader and geometry node graphs.
+                        </figcaption>
+                    </figure>
 
-                                <figure>
-                                        <a href="images/totentanz/stylizedOceanShader_nodeGraph.png"> 
-                                            <img src="images/totentanz/stylizedOceanShader_nodeGraph.png" 
-                                            srcset="images/totentanz/stylizedOceanShader_nodeGraph.png 1000w, 
-                                            images/totentanz/stylizedOceanShader_nodeGraph.png 500w" 
-                                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
-                                        </a>
-                                        <figcaption>
-                                            Stylized ocean shader.
-                                        </figcaption>
-                                    </figure>
+                    <figure>
+                        <a href="images/totentanz/stylizedOceanShader_nodeGraph.png"> 
+                            <img src="images/totentanz/stylizedOceanShader_nodeGraph.png" 
+                            srcset="images/totentanz/stylizedOceanShader_nodeGraph.png 1000w, 
+                            images/totentanz/stylizedOceanShader_nodeGraph.png 500w" 
+                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
+                        </a>
+                        <figcaption>
+                            Stylized ocean shader.
+                        </figcaption>
+                    </figure>
 
-                                <figure>
-                                        <a href="images/totentanz/eeveeFog_nodeGraph.png"> 
-                                            <img src="images/totentanz/eeveeFog_nodeGraph.png" 
-                                            srcset="images/totentanz/eeveeFog_nodeGraph.png 1000w, 
-                                            images/totentanz/eeveeFog_nodeGraph.png 500w" 
-                                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
-                                        </a>
-                                        <figcaption>
-                                            Eevee fog shader graph.
-                                        </figcaption>
-                                    </figure>
-                                </span>
-                            <button class="read-more-btn">See More</button>
+                    <figure>
+                        <a href="images/totentanz/eeveeFog_nodeGraph.png"> 
+                            <img src="images/totentanz/eeveeFog_nodeGraph.png" 
+                            srcset="images/totentanz/eeveeFog_nodeGraph.png 1000w, 
+                            images/totentanz/eeveeFog_nodeGraph.png 500w" 
+                            sizes="(max-width: 1000px) 100vw, 1000px" alt="">
+                        </a>
+                        <figcaption>
+                            Eevee fog shader graph.
+                        </figcaption>
+                    </figure>
+                    </span>
+                    <button class="read-more-btn">See More</button>
                 </div>
             </div>
         </section> <!-- end s-works -->
